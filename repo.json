@@ -6,7 +6,7 @@
     "Description": "Automatically deletes old XIV Instant Messenger (XIM / Messenger) per-player chat log files after a configurable amount of time. Supports per-conversation overrides such as pinning DMs so they are never deleted, custom retention, and per-DM empty-log handling.",
     "InternalName": "XimLogSweeper",
     "AssemblyVersion": "1.0.0.0",
-    "TestingAssemblyVersion": "1.0.0.0",
+    "RepoUrl": "https://github.com/HGD-Angelyx/XimLogSweeper",
     "ApplicableVersion": "any",
     "Tags": [
       "xim",
@@ -19,22 +19,14 @@
     "CategoryTags": [
       "plugin"
     ],
-    "IsHide": false,
-    "IsTestingExclusive": false,
-    "LoadRequiredState": 0,
-    "LoadSync": false,
-    "CanUnloadAsync": false,
-    "LoadPriority": 0,
     "DalamudApiLevel": 15,
     "IconUrl": "",
-    "ImageUrls": null,
-    "DownloadLinkInstall": "https://github.com/HGD-Angelyx/XimLogSweeper/releases/latest/download/XimLogSweeper.zip",
-    "DownloadLinkTesting": "https://github.com/HGD-Angelyx/XimLogSweeper/releases/latest/download/XimLogSweeper.zip",
-    "DownloadLinkUpdate": "https://github.com/HGD-Angelyx/XimLogSweeper/releases/latest/download/XimLogSweeper.zip",
-    "Changelog": "",
-    "IsAvailableForTesting": true,
-    "IsAcceptingFeedback": false,
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "LastUpdated": 1786512222,
     "DownloadCount": 0,
-    "LastUpdated": "2026-08-12T07:00:00Z"
+    "DownloadLinkInstall": "https://github.com/HGD-Angelyx/XimLogSweeper/releases/download/v1.0.0.0/XimLogSweeper.zip",
+    "DownloadLinkTesting": "https://github.com/HGD-Angelyx/XimLogSweeper/releases/download/v1.0.0.0/XimLogSweeper.zip",
+    "DownloadLinkUpdate": "https://github.com/HGD-Angelyx/XimLogSweeper/releases/download/v1.0.0.0/XimLogSweeper.zip"
   }
 ]
