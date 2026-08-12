@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+  <PropertyGroup>
+    <Authors>iwakura</Authors>
+    <Author>iwakura</Author>
+    <Version>1.0.0.0</Version>
+    <Name>XIM Log Sweeper</Name>
+    <Description>Automatically deletes old XIV Instant Messenger (XIM / Messenger) per-player chat log files after a configurable amount of time.</Description>
+    <PackageProjectUrl>https://github.com/NightmareXIV/XIVInstantMessenger</PackageProjectUrl>
+    <Punchline>Automatically cleans up old XIM (Messenger) chat logs.</Punchline>
+    <Tags>xim; messenger; logs; cleanup; privacy; chat</Tags>
+    <CategoryTags>plugin</CategoryTags>
+    <AssemblyName>XimLogSweeper</AssemblyName>
+    <RootNamespace>XimLogSweeper</RootNamespace>
+    <CanUnloadAsync>false</CanUnloadAsync>
+    <AcceptsFeedback>false</AcceptsFeedback>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+</Project>
