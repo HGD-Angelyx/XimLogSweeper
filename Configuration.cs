@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using Dalamud.Configuration;
 
 namespace XimLogSweeper;
@@ -20,5 +21,17 @@ public sealed class Configuration : IPluginConfiguration
 
     public DateTime? LastScanUtc { get; set; }
 
+    public Dictionary<string, ConversationSettings> Conversations { get; set; } = new();
+
     public void Save() => Plugin.PluginInterface.SavePluginConfig(this);
+}
+
+[Serializable]
+public sealed class ConversationSettings
+{
+    public bool Pinned { get; set; }
+
+    public float? RetentionDays { get; set; }
+
+    public bool? DeleteEmptyLogs { get; set; }
 }

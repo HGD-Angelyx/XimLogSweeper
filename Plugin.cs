@@ -28,6 +28,7 @@ public sealed class Plugin : IDalamudPlugin
     public Plugin()
     {
         Configuration = PluginInterface.GetPluginConfig() as Configuration ?? new Configuration();
+        Configuration.Conversations ??= new();
         LogManager = new XimLogManager(Configuration);
 
         ConfigWindow = new ConfigWindow(this);
@@ -67,10 +68,10 @@ public sealed class Plugin : IDalamudPlugin
         try
         {
             var result = LogManager.Scan();
-            Log.Information($"Cleanup ({reason}): deleted {result.Deleted} of {result.Total} XIM log files (retention {Configuration.RetentionDays:0.#} days).");
+            Log.Information($"Cleanup ({reason}): deleted {result.Deleted} of {result.Total} XIM log files ({result.Pinned} pinned, retention {Configuration.RetentionDays:0.#} days).");
 
             if (chatFeedback)
-                ChatGui.Print($"XIM Log Sweeper: deleted {result.Deleted} of {result.Total} old XIM log files.");
+                ChatGui.Print($"XIM Log Sweeper: deleted {result.Deleted} of {result.Total} old XIM log files ({(result.Pinned > 0 ? $"{result.Pinned} pinned, " : "")}retention {Configuration.RetentionDays:0.#} days).");
         }
         catch (Exception ex)
         {
